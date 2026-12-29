@@ -1,0 +1,98 @@
+
+    body {
+        background-color: #eeeeee;
+        font-family: Arial, sans-serif;
+    }
+
+    /* ID Card */
+    .id-card {
+        width: 850px;
+        height: 480px;
+        background-color: white;
+        border: 2px solid #555;
+        margin: 30px auto;
+        position: relative;
+    }
+
+    /* Header */
+    .header {
+        height: 130px;
+        background-color: #382322;
+        color: white;
+        display: flex;
+        align-items: center;
+    }
+
+    .logo img {
+        width: 75px;
+        height: 90px;
+        margin: 15px;
+    }
+
+    .college-name {
+        text-align: center;
+        flex: 1;
+    }
+
+    .college-name h1 {
+        font-size: 32px;
+        margin: 5px;
+    }
+
+    .college-name h3 {
+        display: inline-block;
+        margin: 8px 15px;
+    }
+
+    /* Address */
+    .address {
+        text-align: center;
+        font-weight: bold;
+    }
+
+    /* Temporary Card Heading */
+    .temporary {
+        text-align: right;
+        margin-right: 30px;
+        color: #663333;
+    }
+
+    /* Student Details */
+    .details {
+        width: 650px;
+        padding-left: 30px;
+    }
+
+    .details p {
+        font-size: 18px;
+        border-bottom: 1px dotted #777;
+        padding: 8px;
+        margin: 5px;
+    }
+
+    /* Student Photo */
+    .photo {
+        position: absolute;
+        top: 180px;
+        right: 30px;
+        border: 3px solid #555;
+        padding: 5px;
+    }
+
+    .photo img {
+        width: 170px;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    /* Footer */
+    .footer {
+        position: absolute;
+        bottom: 10px;
+        left: 30px;
+        right: 30px;
+    }
+
+    .footer h3 {
+        text-align: right;
+    }
